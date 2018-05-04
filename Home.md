@@ -130,4 +130,4 @@ python tortilla-predict.py --model-path=experiments/plants_demo/trained_model.ne
 
 **When it's finished, congratulations 👍 !! You classified new images thanks to a Deep Neural Network that you have trained.**
 
-**Find your predicitions inside the `experiments/plants_demo/predictions/prediction.json` file and compare the class you obtained with the subfolder it comes from.**
+**Find your predictions inside the `experiments/plants_demo/predictions/prediction.json` file and compare the class you obtained with the subfolder it comes from.**

@@ -60,6 +60,11 @@ python scripts/data_preparation/prepare_data.py --input-folder-path=tests/data/p
 
 This will create a new folder `plants_demo` in `datasets`. In this folder, a `meta.json` file contains all the information about the preparation.
 
+Print it if you want: 
+```
+python -m json.tool datasets/plants_demo/meta.json
+```
+
 _Or if you took the whole dataset:_
 ```
 python scripts/data_preparation/prepare_data.py --input-folder-path=crowdai --output-folder-path=datasets/plants_demo --dataset-name=plants_demo --min-images-per-class=100 --max-images-per-class=500 --no-copy --absolute-path 
@@ -131,3 +136,14 @@ python tortilla-predict.py --model-path=experiments/plants_demo/trained_model.ne
 **When it's finished, congratulations 👍 !! You classified new images thanks to a Deep Neural Network that you have trained.**
 
 **Find your predictions inside the `experiments/plants_demo/predictions/prediction.json` file and compare the class you obtained with the subfolder it comes from.**
+
+Print the `prediction.json` file on terminal:
+```
+python -m json.tool experiments/plants_demo/predictions/prediction.json
+```
+
+And compare!
+
+_Below: in red (`tests/data/prediction/c_*`) the true label and in green the predicted one!_
+
+[[https://github.com/spMohanty/tortilla/blob/master/static/images/Prediction_file.png]]

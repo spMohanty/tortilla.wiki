@@ -55,14 +55,14 @@ tar xopf crowdai_train.tar
 
 Tortilla needs a specific folder format as well as a validation process of the folder and images. To do so, type: 
 ```
-python scripts/data_preparation/prepare_data.py --input-folder-path=tests/data/plant_diseases --output-folder-path=datasets/plants_demo --max-images-per-class=250
+python scripts/data_preparation/prepare_data.py --input-folder-path=tests/data/plant_diseases --output-folder-path=datasets/plants_demo --dataset-name=plants_demo --max-images-per-class=250
 ```
 
 This will create a new folder `plants_demo` in `datasets`. In this folder, a `meta.json` file contains all the information about the preparation.
 
 _Or if you took the whole dataset:_
 ```
-python scripts/data_preparation/prepare_data.py --input-folder-path=crowdai --output-folder-path=datasets/plants_demo --min-images-per-class=100 --max-images-per-class=500 --no-copy --absolute-path 
+python scripts/data_preparation/prepare_data.py --input-folder-path=crowdai --output-folder-path=datasets/plants_demo --dataset-name=plants_demo --min-images-per-class=100 --max-images-per-class=500 --no-copy --absolute-path 
 ```
 
 ### Train your model
